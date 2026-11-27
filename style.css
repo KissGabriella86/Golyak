@@ -1,0 +1,79 @@
+body{
+    background-color: #FFF8DC;
+    color: #2F4F4F;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+h2, a{
+    color: #FF6347;
+}
+.cimkep{
+    display: block;
+   margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+ }
+
+ .vonal {
+
+    width: 70%;
+    border-bottom: solid 1px;
+    border-color: #cccccc;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15PX;
+ }
+
+ table {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border: none;
+ }
+
+ table img {
+    width: 230px;
+    height: 153px;
+    border: solid 1px;
+ }
+
+ .kep2 {
+    width: 230px;
+    height: 153px;
+    float: right;
+    border: solid 1px;
+    
+ }
+ .table2 {
+   width: 500px;
+   border: none;
+   margin-left:auto ;
+   margin-right: auto;
+   border-spacing: 6px;
+
+ }
+
+ .table2 .oszlop1 {
+   width: 240px;
+   text-align: right;
+
+ }
+
+ .table2 td {
+   padding: 6px;
+   border: none;
+ }
+
+ .table2 h2 {
+   color: #FFF8DC;
+   background-color: #FF6347;
+   text-align: center;
+   padding-top: 6px;
+   padding-bottom: 6px;
+   margin-bottom: 0px;
+
+ }
+ .visszalink {
+   text-align: center;
+   margin-top: 25px;
+ }
